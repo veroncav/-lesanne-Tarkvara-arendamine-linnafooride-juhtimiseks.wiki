@@ -1,5 +1,5 @@
 
-## ### ## Goal
+## Goal
 The primary goal of this project is to develop an intelligent traffic light management system that optimizes traffic flow in urban areas. By utilizing real-time traffic data from sensors and cameras, the system dynamically adjusts signal timings to reduce congestion, improve efficiency, and enhance road safety.
 
 ## Problem Statement
