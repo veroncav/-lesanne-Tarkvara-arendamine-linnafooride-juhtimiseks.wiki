@@ -4,7 +4,9 @@ This wiki serves as the main documentation for the Traffic Light Management Syst
 
 * 
 * 
-* 
+* [3.Conclusion](https://github.com/veroncav/-lesanne-Tarkvara-arendamine-linnafooride-juhtimiseks/wiki/Conclusion)
+
+
 
 
 
