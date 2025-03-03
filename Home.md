@@ -1,1 +1,5 @@
-Welcome to the -lesanne-Tarkvara-arendamine-linnafooride-juhtimiseks wiki!
+### Traffic Light Management System 
+## Welcome to the Project Wiki!
+
+This wiki serves as the main documentation for the Traffic Light Management System, providing details on the project's architecture, components, and development process.
+
