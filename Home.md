@@ -7,5 +7,5 @@ This wiki serves as the main documentation for the Traffic Light Management Syst
 * [1.Project Overview](https://github.com/veroncav/-lesanne-Tarkvara-arendamine-linnafooride-juhtimiseks/wiki/Project-Overview)
 * [2.System Archeticture](https://github.com/veroncav/-lesanne-Tarkvara-arendamine-linnafooride-juhtimiseks/wiki/System-Architecture)
 * [3.Conclusion](https://github.com/veroncav/-lesanne-Tarkvara-arendamine-linnafooride-juhtimiseks/wiki/Conclusion)
-
+* [4.Risk Analysis Table](https://github.com/veroncav/-lesanne-Tarkvara-arendamine-linnafooride-juhtimiseks/wiki/Risk-Analysis-Table)
 ## [Trello Board Link](https://trello.com/b/jSSx9InG/traffic-light-management)
